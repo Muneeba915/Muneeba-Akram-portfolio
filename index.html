@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muneeba Akram | Python & Backend Development Learner</title>
+  <meta name="description" content="Portfolio of Muneeba Akram, an Information Technology graduate learning Python and backend development.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav__brand" href="#home">Muneeba<span></span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">Menu</button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__hi">Hi, I'm</p>
+          <h1 class="hero__name">Muneeba Akram</h1>
+          <p class="hero__title">Python &amp; Backend Development Learner</p>
+          <p class="hero__intro">I'm an Information Technology graduate who builds responsive websites with HTML, CSS and Bootstrap and works with SQL databases and Supabase. I'm looking for an entry-level role where I can grow my web and backend skills.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#contact">Contact Me</a>
+            <a class="btn btn--ghost" href="#projects">View Projects</a>
+          </div>
+          <ul class="socials">
+            <li><a href="https://github.com/Muneeba915" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/muneeba-akram-2a2002388" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:mmuneeba595@gmail.com">Email</a></li>
+          </ul>
+        </div>
+
+        <!-- Profile card (replaces a photo) -->
+        <aside class="card profile" aria-label="Profile summary">
+          <div class="profile__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <dl>
+            <div><dt>Education</dt><dd>BS Information Technology</dd></div>
+            <div><dt>Language</dt><dd>Python</dd></div>
+            <div><dt>Databases</dt><dd>MySQL, PostgreSQL, Supabase</dd></div>
+            <div><dt>Deploys with</dt><dd>GitHub &amp; Vercel</dd></div>
+            <div><dt>Looking for</dt><dd>Entry-level web / backend role</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="container">
+        <ul class="stats">
+          <li class="card"><strong>3.54</strong><span>CGPA out of 4</span></li>
+          <li class="card"><strong>2</strong><span>Live projects</span></li>
+          <li class="card"><strong>10</strong><span>Technologies</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <h2 class="section__title">About Me</h2>
+        <div class="about">
+          <div class="card">
+            <p>I recently graduated with a BS in Information Technology from Thal University Bhakkar. I know Python, HTML, CSS and Bootstrap, and I have worked with MySQL, PostgreSQL and Supabase.</p>
+            <p>I use Git and GitHub to manage my code and deploy my projects on Vercel. I'm a beginner, and I'm focused on learning backend development and building more real projects.</p>
+          </div>
+          <div class="card">
+            <h3>Key highlights</h3>
+            <ul class="checks">
+              <li>BS Information Technology graduate with a 3.54/4 CGPA</li>
+              <li>Built and deployed 2 live web projects on Vercel</li>
+              <li>Work with SQL databases and Supabase</li>
+              <li>Use Git and GitHub to manage project code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <h2 class="section__title">Technical Skills</h2>
+        <p class="section__sub">Technologies and tools I work with</p>
+        <div class="filters" role="group" aria-label="Filter skills">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="language" aria-pressed="false">Language</button>
+          <button class="chip" data-filter="frontend" aria-pressed="false">Frontend</button>
+          <button class="chip" data-filter="database" aria-pressed="false">Databases</button>
+          <button class="chip" data-filter="tools" aria-pressed="false">Tools &amp; Deployment</button>
+        </div>
+        <ul class="skills">
+          <li class="card skill" data-cat="language"><span class="skill__icon" aria-hidden="true">Py</span><b>Python</b><small>Language</small></li>
+          <li class="card skill" data-cat="frontend"><span class="skill__icon" aria-hidden="true">&lt;/&gt;</span><b>HTML</b><small>Frontend</small></li>
+          <li class="card skill" data-cat="frontend"><span class="skill__icon" aria-hidden="true">{ }</span><b>CSS</b><small>Frontend</small></li>
+          <li class="card skill" data-cat="frontend"><span class="skill__icon" aria-hidden="true">B</span><b>Bootstrap</b><small>Frontend</small></li>
+          <li class="card skill" data-cat="database"><span class="skill__icon" aria-hidden="true">Pg</span><b>PostgreSQL</b><small>Database</small></li>
+          <li class="card skill" data-cat="database"><span class="skill__icon" aria-hidden="true">My</span><b>MySQL</b><small>Database</small></li>
+          <li class="card skill" data-cat="database"><span class="skill__icon" aria-hidden="true">Sb</span><b>Supabase</b><small>Database</small></li>
+          <li class="card skill" data-cat="tools"><span class="skill__icon" aria-hidden="true">Gi</span><b>Git</b><small>Tools</small></li>
+          <li class="card skill" data-cat="tools"><span class="skill__icon" aria-hidden="true">Gh</span><b>GitHub</b><small>Tools</small></li>
+          <li class="card skill" data-cat="tools"><span class="skill__icon" aria-hidden="true">&#9650;</span><b>Vercel</b><small>Deployment</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Education & Experience ===== -->
+    <section class="section reveal" id="education">
+      <div class="container two-col">
+        <div>
+          <h2 class="section__title">Education</h2>
+          <article class="card timeline">
+            <h3>BS Information Technology</h3>
+            <p>Thal University Bhakkar, Pakistan</p>
+            <p class="muted">2022 &ndash; 2026 &nbsp;|&nbsp; CGPA: 3.54/4</p>
+          </article>
+        </div>
+        <div>
+          <h2 class="section__title">Experience</h2>
+          <article class="card timeline">
+            <h3>Freelance Social Media Manager</h3>
+            <p>FS Techlancers, Pakistan</p>
+            <ul class="checks">
+              <li>Managed a Facebook page, including content posting and engagement</li>
+              <li>Designed creative visuals and digital content to support brand communication</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__sub">Things I have built and deployed</p>
+        <div class="projects">
+
+          <article class="card project">
+            <span class="badge">Personal Project</span>
+            <h3>Kinfolk Web</h3>
+            <p>A web application built with Next.js, Node.js and Supabase, developed with AI-assisted tools and deployed live on Vercel.</p>
+            <ul class="tags" aria-label="Technologies used"><li>Next.js</li><li>Node.js</li><li>Supabase</li><li>Vercel</li></ul>
+            <div class="project__links">
+              <!-- TODO: replace "#" with your GitHub repository link -->
+              <a class="link" href="#" aria-disabled="true">GitHub Repository</a>
+              <a class="link" href="https://kinfolk-web-muneeba915.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="card project">
+            <span class="badge">Final Year Project</span>
+            <h3>Local Service Provider Platform</h3>
+            <p>A web platform that connects customers with local service providers through account-based access and service-request workflows.</p>
+            <ul class="tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>Vercel</li></ul>
+            <div class="project__links">
+              <!-- TODO: replace "#" with your GitHub repository link -->
+              <a class="link" href="#" aria-disabled="true">GitHub Repository</a>
+              <a class="link" href="https://local-service-finder-one.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <h2 class="section__title">Let's Work Together</h2>
+        <p class="section__sub">Have an opportunity or a question? Send me a message.</p>
+        <div class="contact">
+          <ul class="contact__list">
+            <li class="card"><span class="muted">Email</span><a href="mailto:mmuneeba595@gmail.com">mmuneeba595@gmail.com</a></li>
+            <li class="card"><span class="muted">LinkedIn</span><a href="https://www.linkedin.com/in/muneeba-akram-2a2002388" target="_blank" rel="noopener noreferrer">muneeba-akram</a></li>
+            <li class="card"><span class="muted">GitHub</span><a href="https://github.com/Muneeba915" target="_blank" rel="noopener noreferrer">Muneeba915</a></li>
+          </ul>
+          <!-- Design only: no backend is connected -->
+          <form class="card form" id="contact-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button class="btn" type="submit">Send Message</button>
+            <p class="form__note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> Muneeba Akram</p>
+      <p><a href="https://github.com/Muneeba915" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/muneeba-akram-2a2002388" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+</body>
+</html>
